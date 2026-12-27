@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.FeltByEar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="colorPrimary">#FFD99A</item>
+        <item name="android:windowBackground">#101D1A</item>
+        <item name="android:textColor">#FCF5E5</item>
+    </style>
+</resources>

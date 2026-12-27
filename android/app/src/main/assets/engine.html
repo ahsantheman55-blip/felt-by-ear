@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<title>Felt by Ear engine</title>
+<script>
+window.localStorage=(function(){
+  const data={};
+  return {
+    getItem:k=>Object.prototype.hasOwnProperty.call(data,k)?data[k]:null,
+    setItem:(k,v)=>{data[k]=String(v)},
+    removeItem:k=>{delete data[k]},
+    clear:()=>{for(const k of Object.keys(data))delete data[k]},
+    _dump:()=>JSON.stringify(data),
+    _load:raw=>{try{const o=JSON.parse(raw||'{}');for(const k of Object.keys(data))delete data[k];Object.assign(data,o)}catch(e){}}
+  };
+})();
+</script>
+<script src="js/poker.js"></script>
+<script src="js/eval.js"></script>
+<script src="js/odds.js"></script>
+<script src="js/personalities.js"></script>
+<script src="js/commentary.js"></script>
+<script src="js/tournament.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/android_ext.js"></script>
+<script src="js/android_controller.js"></script>
+</html>

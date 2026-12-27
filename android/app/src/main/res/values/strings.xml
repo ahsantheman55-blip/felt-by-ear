@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Felt by Ear</string>
+    <string name="enable_voice">Enable voice commands</string>
+    <string name="stop_voice">Stop listening</string>
+</resources>
